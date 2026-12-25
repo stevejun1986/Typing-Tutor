@@ -44,3 +44,9 @@ Progress is saved in `~/.local/share/typing_fun.json`. Copy that file to move it
 
 Edit `WORD_LEVELS` and `SENTENCES` near the top of `typing_fun.py`.
 Each word needs a picture of the same name in `PICTURES`.
+
+## License
+
+Copyright (C) 2026 stevejun1986
+
+Free software under the GNU General Public License, version 3 or later. See [LICENSE](LICENSE).
